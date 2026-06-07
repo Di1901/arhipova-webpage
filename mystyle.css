@@ -1,6 +1,7 @@
-h1 {
-    font-family: Arial, sans-serif;
-    font-size: 28px;
-    color: darkred;
+th {
+    background-color: StateBlue;
+    color: white;
+    front-weight: bold;
+    padding: 12px;
     text-align: cehter;
 }
