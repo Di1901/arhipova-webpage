@@ -12,3 +12,9 @@ th {
     padding: 12px;
     text-align: cehter;
 }
+td {
+    background-color: darkorange;
+    padding: 8px;
+    front-family: monospace;
+    text-align: left;
+}
