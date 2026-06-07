@@ -13,9 +13,7 @@ th {
     text-align: cehter;
 }
 td {
-    background-color: darkorange;
-    padding: 8px;
-    front-family: monospace;
-    text-align: left;
+    background-color: yellow;
+    text-align: center;
+    border: 1px solid blask;
 }
-
