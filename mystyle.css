@@ -1,6 +1,7 @@
 h1 {
-    font-family: Arial, sans-serif;
-    font-size: 28px;
-    color: darkred;
-    text-align: cehter;
+    font-family: 'Times New Roman', sans-serif;
+    font-size: 32px;
+    color: blue;
+    text-align: right;
+    text-transform: uppercase;
 }
