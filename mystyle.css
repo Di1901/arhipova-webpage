@@ -6,7 +6,7 @@ h1 {
     text-transform: uppercase;
 }
 th {
-    background-color: StateBlue;
+    background-color: red;
     color: white;
     front-weight: bold;
     padding: 12px;
@@ -15,6 +15,7 @@ th {
 td {
     background-color: darkorange;
     padding: 8px;
+    text-align: center;
+    border: 1px solid blask;
     front-family: monospace;
-    text-align: left;
 }
