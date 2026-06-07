@@ -6,9 +6,16 @@ h1 {
     text-transform: uppercase;
 }
 th {
-    background-color: StateBlue;
+    background-color: red;
     color: white;
     front-weight: bold;
     padding: 12px;
     text-align: cehter;
 }
+td {
+    background-color: darkorange;
+    padding: 8px;
+    front-family: monospace;
+    text-align: left;
+}
+
