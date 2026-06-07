@@ -19,3 +19,12 @@ td {
     border: 1px solid blask;
     front-family: monospace;
 }
+footer a {
+    text-decoration: none;
+    color: green;
+}
+footer a:hover {
+    color: pink;
+    text-decoration: underline;
+}
+
